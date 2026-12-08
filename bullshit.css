@@ -1,0 +1,11 @@
+.inblock {
+    max-width: 1920px;
+    min-width: 1080px;
+    margin: auto;
+    justify-content: center;
+}
+.hello {
+    color: black;
+    font-family: Verdana, Arial, Trebuchet;
+    
+}

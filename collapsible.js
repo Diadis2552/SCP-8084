@@ -14,8 +14,6 @@ btn2.addEventListener('click', () => {
     blocks.style.display = blocks.style.display === "none" ? "block" : "none";
 
 })
-
-
 const btn3 = document.querySelector('#bttn3');
 const recov = document.querySelector('#recovery');
 const content2 = document.querySelector('#content2');
@@ -58,8 +56,6 @@ btn8.addEventListener('click', () => {
     content4.style.display = content4.style.display === "block" ? "none" : "block";
     expcontent.style.display = expcontent.style.display === "none" ? "block" : "none";
 })
-
-
 const btn11 = document.querySelector('#bttn11');
 const test = document.querySelector('#test');
 const content5 = document.querySelector('#content5');
@@ -102,3 +98,53 @@ btn14.addEventListener('click', () => {
     test3.style.display = test3.style.display === "none" ? "block" : "none";
 
 })
+const emailbtn = document.querySelector('#emailbtn');
+const emailbody = document.querySelector('#emailform');
+const emailfolded = document.querySelector("#emailfolded")
+
+emailbtn.addEventListener('click', () => {
+    emailbody.style.display = emailbody.style.display === "none" ? "block" : "none";
+    emailfolded.style.display = emailfolded.style.display === "block" ? "none" : "block";
+})
+const btn17 = document.querySelector('#bttn17');
+const AddendumDebrief = document.querySelector('#Addendum-Debrief');
+const content11 = document.querySelector('#content11');
+const btn16 = document.querySelector('#bttn16');
+
+btn17.addEventListener('click', () => {
+    AddendumDebrief.style.display = AddendumDebrief.style.display === "block" ? "none" : "block";
+    content11.style.display = content11.style.display === "none" ? "block" : "none";
+})
+btn16.addEventListener('click', () => {
+    content11.style.display = content11.style.display === "block" ? "none" : "block";
+    AddendumDebrief.style.display = AddendumDebrief.style.display === "none" ? "block" : "none";
+
+})
+
+const btn19 = document.querySelector('#bttn19');
+const document1 = document.querySelector('#document1');
+const content12 = document.querySelector('#content12');
+const btn18 = document.querySelector('#bttn18');
+
+btn19.addEventListener('click', () => {
+    document1.style.display = document1.style.display === "block" ? "none" : "block";
+    content12.style.display = content12.style.display === "none" ? "block" : "none";
+})
+btn18.addEventListener('click', () => {
+    content12.style.display = content12.style.display === "block" ? "none" : "block";
+    document1.style.display = document1.style.display === "none" ? "block" : "none";
+})
+document.addEventListener('click', e => {
+    const isDropdownbtn = e.target.matches("[data-dropdown-button]")
+    if (!isDropdownbtn && e.target.closest("[data-dropdown]") != null) return
+
+    let currentDropdown
+    if (isDropdownbtn) {
+        currentDropdown = e.target.closest("[data-dropdown]")
+        currentDropdown.classList.toggle("active")
+    }
+
+    document.querySelectorAll("[data-dropdown].active").forEach(dropdown => {
+        if (dropdown === currentDropdown) return
+        dropdown.classList.remove("active")
+    })})
